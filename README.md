@@ -4,7 +4,7 @@ A Python-based project for developing an AI-powered resume and job matching syst
 
 ## Current Milestone
 
-Week 1 – Repository Setup and Synthetic Dataset Generation.
+Week 2 - Skill Taxonomy and Normalization.
 
 ## Technology Stack
 
@@ -21,6 +21,27 @@ Week 1 – Repository Setup and Synthetic Dataset Generation.
 
 The repository contains source code, automated tests, synthetic datasets, and environment configuration.
 
+## Skill Taxonomy and Normalization
+
+The project includes a structured skill taxonomy containing:
+
+- 5 skill categories: Machine Learning, Data, Backend, Frontend, and DevOps.
+- 72 canonical skills.
+- 81 skill aliases.
+
+The taxonomy maps alternative skill names and abbreviations
+to their canonical names.
+
+The skill normalizer supports:
+
+- Case-insensitive skill matching.
+- Alias-to-canonical skill mapping.
+- Technical skills containing special characters.
+- Word-boundary matching to reduce false positives.
+- Longest-match overlap resolution.
+- Preservation of original matched phrases.
+- Cached taxonomy lookups and regex patterns.
+
 ## Dataset
 
 - 300 synthetic candidates
@@ -31,7 +52,7 @@ All datasets are generated using a fixed random seed for reproducibility.
 
 ## Testing
 
-Run the test suite:
+Run the complete test suite:
 
 ```bash
 python -m pytest -c pytest.ini -v
@@ -39,5 +60,6 @@ python -m pytest -c pytest.ini -v
 
 ## Project Status
 
-Currently developing the foundational repository and synthetic data generation pipeline.
+The repository setup and synthetic dataset generation are complete.
 
+The Week 2 skill taxonomy and normalization module has been implemented, including taxonomy validation, skill lookup, matching, and automated tests.

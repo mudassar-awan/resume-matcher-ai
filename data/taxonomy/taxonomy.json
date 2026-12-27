@@ -1,0 +1,305 @@
+{
+  "version": "1.0",
+  "categories": {
+    "machine_learning": [
+  {
+    "canonical_name": "Machine Learning",
+    "aliases": ["ML"]
+  },
+  {
+    "canonical_name": "Deep Learning",
+    "aliases": ["DL"]
+  },
+  {
+    "canonical_name": "Supervised Learning",
+    "aliases": []
+  },
+  {
+    "canonical_name": "Unsupervised Learning",
+    "aliases": []
+  },
+  {
+    "canonical_name": "Reinforcement Learning",
+    "aliases": ["RL"]
+  },
+  {
+    "canonical_name": "Neural Networks",
+    "aliases": ["Neural Network", "NN"]
+  },
+  {
+    "canonical_name": "TensorFlow",
+    "aliases": ["TF", "Tensor Flow"]
+  },
+  {
+    "canonical_name": "PyTorch",
+    "aliases": ["Torch"]
+  },
+  {
+    "canonical_name": "Keras",
+    "aliases": []
+  },
+  {
+    "canonical_name": "Scikit-learn",
+    "aliases": ["sklearn", "scikit learn"]
+  },
+  {
+    "canonical_name": "XGBoost",
+    "aliases": ["XGB", "Extreme Gradient Boosting"]
+  },
+  {
+    "canonical_name": "LightGBM",
+    "aliases": ["LGBM", "Light Gradient Boosting Machine"]
+  },
+  {
+    "canonical_name": "CatBoost",
+    "aliases": []
+  },
+  {
+    "canonical_name": "Computer Vision",
+    "aliases": []
+  },
+  {
+    "canonical_name": "Natural Language Processing",
+    "aliases": ["NLP", "Natural Language Processing (NLP)"]
+  }
+],
+    "data": [
+  {
+    "canonical_name": "Python",
+    "aliases": []
+  },
+  {
+    "canonical_name": "NumPy",
+    "aliases": ["Numerical Python"]
+  },
+  {
+    "canonical_name": "Pandas",
+    "aliases": []
+  },
+  {
+    "canonical_name": "SQL",
+    "aliases": ["Structured Query Language"]
+  },
+  {
+    "canonical_name": "PostgreSQL",
+    "aliases": ["Postgres"]
+  },
+  {
+    "canonical_name": "MySQL",
+    "aliases": []
+  },
+  {
+    "canonical_name": "MongoDB",
+    "aliases": ["Mongo"]
+  },
+  {
+    "canonical_name": "Apache Spark",
+    "aliases": ["Spark", "PySpark"]
+  },
+  {
+    "canonical_name": "Apache Hadoop",
+    "aliases": ["Hadoop"]
+  },
+  {
+    "canonical_name": "Matplotlib",
+    "aliases": ["mpl"]
+  },
+  {
+    "canonical_name": "Seaborn",
+    "aliases": []
+  },
+  {
+    "canonical_name": "R",
+    "aliases": []
+  },
+  {
+    "canonical_name": "Data Visualization",
+    "aliases": ["Data Viz"]
+  },
+  {
+    "canonical_name": "Statistics",
+    "aliases": ["Statistical Analysis"]
+  },
+  {
+    "canonical_name": "Microsoft Excel",
+    "aliases": ["Excel", "MS Excel"]
+  },
+  {
+    "canonical_name": "Tableau",
+    "aliases": []
+  }
+],
+    "backend": [
+  {
+    "canonical_name": "Java",
+    "aliases": ["Java SE"]
+  },
+  {
+    "canonical_name": "JavaScript",
+    "aliases": ["JS", "ECMAScript"]
+  },
+  {
+    "canonical_name": "Node.js",
+    "aliases": ["NodeJS", "Node JS"]
+  },
+  {
+    "canonical_name": "Python Backend Development",
+    "aliases": ["Python Backend"]
+  },
+  {
+    "canonical_name": "Django",
+    "aliases": ["Django Framework"]
+  },
+  {
+    "canonical_name": "Flask",
+    "aliases": ["Flask Framework"]
+  },
+  {
+    "canonical_name": "Go",
+    "aliases": ["Golang"]
+  },
+  {
+    "canonical_name": "FastAPI",
+    "aliases": ["Fast API"]
+  },
+  {
+    "canonical_name": "Spring Boot",
+    "aliases": []
+  },
+  {
+    "canonical_name": "PHP",
+    "aliases": ["PHP: Hypertext Preprocessor"]
+  },
+  {
+    "canonical_name": "Laravel",
+    "aliases": ["Laravel Framework"]
+  },
+  {
+    "canonical_name": "C++",
+    "aliases": ["CPP"]
+  },
+  {
+    "canonical_name": "C#",
+    "aliases": ["C Sharp", "C-Sharp"]
+  },
+  {
+    "canonical_name": ".NET",
+    "aliases": ["dotnet", "dot net"]
+  },
+  {
+    "canonical_name": "Ruby on Rails",
+    "aliases": ["Rails","ROR"]
+  },
+  {
+    "canonical_name": "REST API",
+    "aliases": ["RESTful API", "REST"]
+  }
+],
+    "frontend": [
+  {
+    "canonical_name": "HTML",
+    "aliases": ["HTML5", "HyperText Markup Language"]
+  },
+  {
+    "canonical_name": "CSS",
+    "aliases": ["CSS3", "Cascading Style Sheets"]
+  },
+  {
+    "canonical_name": "React",
+    "aliases": ["React.js", "ReactJS"]
+  },
+  {
+    "canonical_name": "Angular",
+    "aliases": []
+  },
+  {
+    "canonical_name": "Vue.js",
+    "aliases": ["Vue", "VueJS"]
+  },
+  {
+    "canonical_name": "Next.js",
+    "aliases": ["NextJS"]
+  },
+  {
+    "canonical_name": "TypeScript",
+    "aliases": ["TS"]
+  },
+  {
+    "canonical_name": "Bootstrap",
+    "aliases": []
+  },
+  {
+    "canonical_name": "Tailwind CSS",
+    "aliases": ["Tailwind", "TailwindCSS"]
+  },
+  {
+    "canonical_name": "Sass",
+    "aliases": ["SCSS", "Syntactically Awesome Style Sheets"]
+  }
+],
+    "devops": [
+  {
+    "canonical_name": "Docker",
+    "aliases": ["Docker Engine"]
+  },
+  {
+    "canonical_name": "Kubernetes",
+    "aliases": ["K8s"]
+  },
+  {
+  "canonical_name": "Git",
+  "aliases": ["Git Version Control"]
+  },
+  {
+  "canonical_name": "GitHub Actions",
+  "aliases": ["GitHub Actions Workflow"]
+  },
+  {
+  "canonical_name": "Jenkins",
+  "aliases": ["Jenkins CI"]
+  },
+  {
+  "canonical_name": "Linux",
+  "aliases": ["GNU/Linux"]
+  },
+  {
+    "canonical_name": "Amazon Web Services",
+    "aliases": ["AWS","AWS Cloud"]
+  },
+  {
+    "canonical_name": "Microsoft Azure",
+    "aliases": ["Azure", "Azure Cloud"]
+  },
+  {
+    "canonical_name": "Google Cloud Platform",
+    "aliases": ["GCP", "Google Cloud","GCP Cloud"]
+  },
+  {
+    "canonical_name": "Terraform",
+    "aliases": ["HashiCorp Terraform"]
+  },
+  {
+    "canonical_name": "Ansible",
+    "aliases": ["Ansible Automation"]
+  },
+  {
+    "canonical_name": "CI/CD",
+    "aliases": ["Continuous Integration", "Continuous Deployment",
+                "Continuous Integration and Continuous Deployment"
+              ]
+  },
+  {
+    "canonical_name": "Nginx",
+    "aliases": []
+  },
+  {
+    "canonical_name": "Apache HTTP Server",
+    "aliases": []
+  },
+  {
+    "canonical_name": "Prometheus",
+    "aliases": []
+  }
+]
+  }
+}
